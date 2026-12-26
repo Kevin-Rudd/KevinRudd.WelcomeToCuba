@@ -1,5 +1,5 @@
 {
-	"version": "0.9.0",
+	"version": "0.9.1",
 	"id": "KevinRudd.WelcomeToCuba",
 	"name": "Welcome To Cuba",
 	"blobsFolders": ["blobs"],
@@ -9,7 +9,6 @@
 	"authors": ["Kevin Rudd"],
 	"peacockPlugins": ["WelcomeToCuba.plugin.js"],
 	"dependencies": [
-
 		"00870F35C4100A12,009F13E2E3F941F2,001C19288621834A",
 		"0049E402097FE46D,000BA41D084B1850",{
 			"runtimeID": "0016857FFC1B3C75,00C9828BAE046227,00C312F3F201A74E",
@@ -263,79 +262,87 @@
 				}
 			},
 	"localisation": {
-		"english": {
-			"UI_LOCATION_PARENT_CUBA_COUNTRY": "Cuba",
-			"UI_LOCATION_PARENT_CUBA_CITY": "Sierra Cantante",
-			"UI_LOCATION_CUBA_COUNTRY": "Cuba",
-			"UI_LOCATION_CUBA_CITY": "Sierra Cantante",
-			"UI_LOCATION_CUBA_TITLE": "Welcome To Cuba",
-			"UI_CUBA_OBJECTIVE_SAFE": "The client needs to find out who hired the mercenaries to run operations in Cuba, and they need evidence",
-			"UI_CUBA_BRIEFING": "The Jaguars are a mercenary group operating in Latina America. They've recently expanded operations into Cuba and the client is not happy with this development. They need to find out who's hired the Jaguars and send a message they're not welcome in the country by eliminating the mercenary leader, Juan Cortazar.\n\nYou know what to do, 47."},
-		"french": {
-			"UI_LOCATION_PARENT_CUBA_COUNTRY": "Cuba",
-			"UI_LOCATION_PARENT_CUBA_CITY": "Sierra Cantante",
-			"UI_LOCATION_CUBA_COUNTRY": "Cuba",
-			"UI_LOCATION_CUBA_CITY": "Sierra Cantante",
-			"UI_LOCATION_CUBA_TITLE": "Welcome To Cuba",
-			"UI_CUBA_OBJECTIVE_SAFE": "The client needs to find out who hired the mercenaries to run operations in Cuba, and they need evidence",
-			"UI_CUBA_BRIEFING": "The Jaguars are a mercenary group operating in Latina America. They've recently expanded operations into Cuba and the client is not happy with this development. They need to find out who's hired the Jaguars and send a message they're not welcome in the country by eliminating the mercenary leader, Juan Cortazar.\n\nYou know what to do, 47."},
-		"italian": {
-			"UI_LOCATION_PARENT_CUBA_COUNTRY": "Cuba",
-			"UI_LOCATION_PARENT_CUBA_CITY": "Sierra Cantante",
-			"UI_LOCATION_CUBA_COUNTRY": "Cuba",
-			"UI_LOCATION_CUBA_CITY": "Sierra Cantante",
-			"UI_LOCATION_CUBA_TITLE": "Welcome To Cuba",
-			"UI_CUBA_OBJECTIVE_SAFE": "The client needs to find out who hired the mercenaries to run operations in Cuba, and they need evidence",
-			"UI_CUBA_BRIEFING": "The Jaguars are a mercenary group operating in Latina America. They've recently expanded operations into Cuba and the client is not happy with this development. They need to find out who's hired the Jaguars and send a message they're not welcome in the country by eliminating the mercenary leader, Juan Cortazar.\n\nYou know what to do, 47."},
-		"german": {
-			"UI_LOCATION_PARENT_CUBA_COUNTRY": "Kuba",
-			"UI_LOCATION_PARENT_CUBA_CITY": "Sierra Cantante",
-			"UI_LOCATION_CUBA_COUNTRY": "Kuba",
-			"UI_LOCATION_CUBA_CITY": "Sierra Cantante",
-			"UI_LOCATION_CUBA_TITLE": "Wilkommen zu Kuba",
-			"UI_CUBA_OBJECTIVE_SAFE": "The client needs to find out who hired the mercenaries to run operations in Cuba, and they need evidence",
-			"UI_CUBA_BRIEFING": "The Jaguars are a mercenary group operating in Latina America. They've recently expanded operations into Cuba and the client is not happy with this development. They need to find out who's hired the Jaguars and send a message they're not welcome in the country by eliminating the mercenary leader, Juan Cortazar.\n\nYou know what to do, 47."},
-		"spanish": {
-			"UI_LOCATION_PARENT_CUBA_COUNTRY": "Cuba",
-			"UI_LOCATION_PARENT_CUBA_CITY": "Sierra Cantante",
-			"UI_LOCATION_CUBA_COUNTRY": "Cuba",
-			"UI_LOCATION_CUBA_CITY": "Sierra Cantante",
-			"UI_LOCATION_CUBA_TITLE": "Welcome To Cuba",
-			"UI_CUBA_OBJECTIVE_SAFE": "The client needs to find out who hired the mercenaries to run operations in Cuba, and they need evidence",
-			"UI_CUBA_BRIEFING": "The Jaguars are a mercenary group operating in Latina America. They've recently expanded operations into Cuba and the client is not happy with this development. They need to find out who's hired the Jaguars and send a message they're not welcome in the country by eliminating the mercenary leader, Juan Cortazar.\n\nYou know what to do, 47."},
-		"russian": {
-            "UI_LOCATION_PARENT_CUBA_COUNTRY": "Куба",
-            "UI_LOCATION_PARENT_CUBA_CITY": "Сьерра Кантанте",
-            "UI_LOCATION_CUBA_COUNTRY": "Куба",
-            "UI_LOCATION_CUBA_CITY": "Сьерра Кантанте",
-            "UI_LOCATION_CUBA_TITLE": "Добро пожаловать на Кубу",
-            "UI_CUBA_OBJECTIVE_SAFE": "Клиенту необходимо выяснить кто нанял отряд наёмников для операций на Кубе, и необходимы серьёзные доказательства",
-            "UI_CUBA_BRIEFING": "«Ягуары» — группа наемников, действующая в Латинской Америке. Недавно они расширили свою деятельность на Кубу, и клиент этим не доволен. Он хочет выяснить, кто нанял «Ягуаров», и дать понять, что им не рады в стране, устранив лидера наемников Хуана Кортасара..\n\nВы знаете что делать, 47."},
-		"chineseSimplified": {
-			"UI_LOCATION_PARENT_CUBA_COUNTRY": "古巴",
-			"UI_LOCATION_PARENT_CUBA_CITY": "歌唱山脉",
-			"UI_LOCATION_CUBA_COUNTRY": "古巴",
-			"UI_LOCATION_CUBA_CITY": "歌唱山脉",
-			"UI_LOCATION_CUBA_TITLE": "Welcome To Cuba",
-			"UI_CUBA_OBJECTIVE_SAFE": "The client needs to find out who hired the mercenaries to run operations in Cuba, and they need evidence",
-			"UI_CUBA_BRIEFING": "The Jaguars are a mercenary group operating in Latina America. They've recently expanded operations into Cuba and the client is not happy with this development. They need to find out who's hired the Jaguars and send a message they're not welcome in the country by eliminating the mercenary leader, Juan Cortazar.\n\nYou know what to do, 47."},
-		"chineseTraditional": {
-			"UI_LOCATION_PARENT_CUBA_COUNTRY": "古巴",
-			"UI_LOCATION_PARENT_CUBA_CITY": "歌唱山脈",
-			"UI_LOCATION_CUBA_COUNTRY": "古巴",
-			"UI_LOCATION_CUBA_CITY": "歌唱山脈",
-			"UI_LOCATION_CUBA_TITLE": "Welcome To Cuba",
-			"UI_CUBA_OBJECTIVE_SAFE": "The client needs to find out who hired the mercenaries to run operations in Cuba, and they need evidence",
-			"UI_CUBA_BRIEFING": "The Jaguars are a mercenary group operating in Latina America. They've recently expanded operations into Cuba and the client is not happy with this development. They need to find out who's hired the Jaguars and send a message they're not welcome in the country by eliminating the mercenary leader, Juan Cortazar.\n\nYou know what to do, 47."},
-		"japanese": {
-			"UI_LOCATION_PARENT_CUBA_COUNTRY": "キューバ",
-			"UI_LOCATION_PARENT_CUBA_CITY": "歌う山脈",
-			"UI_LOCATION_CUBA_COUNTRY": "キューバ",
-			"UI_LOCATION_CUBA_CITY": "歌う山脈",
-			"UI_LOCATION_CUBA_TITLE": "Welcome To Cuba",
-			"UI_CUBA_OBJECTIVE_SAFE": "The client needs to find out who hired the mercenaries to run operations in Cuba, and they need evidence",
-			"UI_CUBA_BRIEFING": "The Jaguars are a mercenary group operating in Latina America. They've recently expanded operations into Cuba and the client is not happy with this development. They need to find out who's hired the Jaguars and send a message they're not welcome in the country by eliminating the mercenary leader, Juan Cortazar.\n\nYou know what to do, 47."
-		}
+  "english": {
+    "UI_LOCATION_PARENT_CUBA_COUNTRY": "Cuba",
+    "UI_LOCATION_PARENT_CUBA_CITY": "Sierra Cantante",
+    "UI_LOCATION_CUBA_COUNTRY": "Cuba",
+    "UI_LOCATION_CUBA_CITY": "Sierra Cantante",
+    "UI_LOCATION_CUBA_TITLE": "Welcome To Cuba",
+    "UI_CUBA_OBJECTIVE_SAFE": "The client needs to find out who hired the mercenaries to run operations in Cuba, and they need evidence",
+    "UI_CUBA_BRIEFING": "The Jaguars are a mercenary group operating in Latina America. They've recently expanded operations into Cuba and the client is not happy with this development. They need to find out who's hired the Jaguars and send a message they're not welcome in the country by eliminating the mercenary leader, Juan Cortazar.\n\nYou know what to do, 47."
+  },
+  "french": {
+    "UI_LOCATION_PARENT_CUBA_COUNTRY": "Cuba",
+    "UI_LOCATION_PARENT_CUBA_CITY": "Sierra Cantante",
+    "UI_LOCATION_CUBA_COUNTRY": "Cuba",
+    "UI_LOCATION_CUBA_CITY": "Sierra Cantante",
+    "UI_LOCATION_CUBA_TITLE": "Bienvenue à Cuba",
+    "UI_CUBA_OBJECTIVE_SAFE": "Le client doit découvrir qui a engagé les mercenaires pour mener des opérations à Cuba, et il lui faut des preuves.",
+    "UI_CUBA_BRIEFING": "Les Jaguars sont un groupe de mercenaires opérant en Amérique latine. Ils ont récemment étendu leurs opérations à Cuba, une évolution qui déplaît fortement au client. Il faut découvrir qui a engagé les Jaguars et leur faire comprendre qu'ils ne sont pas les bienvenus dans le pays en éliminant leur chef, Juan Cortazar.\n\nVous savez ce qu'il vous reste à faire, 47."
+  },
+  "italian": {
+    "UI_LOCATION_PARENT_CUBA_COUNTRY": "Cuba",
+    "UI_LOCATION_PARENT_CUBA_CITY": "Sierra Cantante",
+    "UI_LOCATION_CUBA_COUNTRY": "Cuba",
+    "UI_LOCATION_CUBA_CITY": "Sierra Cantante",
+    "UI_LOCATION_CUBA_TITLE": "Benvenuti a Cuba",
+    "UI_CUBA_OBJECTIVE_SAFE": "Il cliente deve scoprire chi ha ingaggiato i mercenari per condurre operazioni a Cuba e ha bisogno di prove.",
+    "UI_CUBA_BRIEFING": "I Jaguars sono un gruppo di mercenari che opera in America Latina. Di recente hanno esteso le loro attività a Cuba, e il cliente non ha affatto gradito questa novità. Bisogna scoprire chi ha ingaggiato i Jaguars e mandare un messaggio chiaro: non sono i benvenuti nel Paese. Per farlo, bisogna eliminare il loro capo, Juan Cortazar.\n\nSai cosa fare, 47."
+  },
+  "german": {
+    "UI_LOCATION_PARENT_CUBA_COUNTRY": "Kuba",
+    "UI_LOCATION_PARENT_CUBA_CITY": "Sierra Cantante",
+    "UI_LOCATION_CUBA_COUNTRY": "Kuba",
+    "UI_LOCATION_CUBA_CITY": "Sierra Cantante",
+    "UI_LOCATION_CUBA_TITLE": "Willkommen in Kuba",
+    "UI_CUBA_OBJECTIVE_SAFE": "Der Auftraggeber muss herausfinden, wer die Söldner für ihre Einsätze in Kuba angeheuert hat, und benötigt dafür Beweise.",
+    "UI_CUBA_BRIEFING": "Die Jaguars sind eine Söldnergruppe, die in Lateinamerika operiert. Kürzlich haben sie ihre Aktivitäten auf Kuba ausgeweitet, was dem Auftraggeber überhaupt nicht gefällt. Es muss herausgefunden werden, wer die Jaguars angeheuert hat. Gleichzeitig soll ihnen durch die Ausschaltung ihres Anführers Juan Cortazar unmissverständlich klargemacht werden, dass sie im Land nicht willkommen sind.\n\nDu weißt, was zu tun ist, 47."
+  },
+  "spanish": {
+    "UI_LOCATION_PARENT_CUBA_COUNTRY": "Cuba",
+    "UI_LOCATION_PARENT_CUBA_CITY": "Sierra Cantante",
+    "UI_LOCATION_CUBA_COUNTRY": "Cuba",
+    "UI_LOCATION_CUBA_CITY": "Sierra Cantante",
+    "UI_LOCATION_CUBA_TITLE": "Bienvenidos a Cuba",
+    "UI_CUBA_OBJECTIVE_SAFE": "El cliente necesita averiguar quién contrató a los mercenarios para llevar a cabo operaciones en Cuba y necesita pruebas.",
+    "UI_CUBA_BRIEFING": "Los Jaguars son un grupo de mercenarios que opera en América Latina. Recientemente han ampliado sus operaciones a Cuba, algo que no le ha sentado nada bien al cliente. Necesitan averiguar quién ha contratado a los Jaguars y dejarles claro que no son bienvenidos en el país eliminando a su líder, Juan Cortazar.\n\nYa sabes lo que tienes que hacer, 47."
+  },
+  "russian": {
+    "UI_LOCATION_PARENT_CUBA_COUNTRY": "Куба",
+    "UI_LOCATION_PARENT_CUBA_CITY": "Сьерра-Кантанте",
+    "UI_LOCATION_CUBA_COUNTRY": "Куба",
+    "UI_LOCATION_CUBA_CITY": "Сьерра-Кантанте",
+    "UI_LOCATION_CUBA_TITLE": "Добро пожаловать на Кубу",
+    "UI_CUBA_OBJECTIVE_SAFE": "Клиенту необходимо выяснить, кто нанял наёмников для проведения операций на Кубе, и собрать доказательства.",
+    "UI_CUBA_BRIEFING": "«Ягуары» — группа наёмников, действующая в Латинской Америке. Недавно они расширили свою деятельность на Кубу, и клиент крайне недоволен этим развитием событий. Необходимо выяснить, кто нанял «Ягуаров», и дать им понять, что им не рады в стране, устранив их лидера, Хуана Кортасара.\n\nВы знаете, что делать, 47."
+  },
+  "chineseSimplified": {
+    "UI_LOCATION_PARENT_CUBA_COUNTRY": "古巴",
+    "UI_LOCATION_PARENT_CUBA_CITY": "歌唱山脉",
+    "UI_LOCATION_CUBA_COUNTRY": "古巴",
+    "UI_LOCATION_CUBA_CITY": "歌唱山脉",
+    "UI_LOCATION_CUBA_TITLE": "欢迎来到古巴",
+    "UI_CUBA_OBJECTIVE_SAFE": "客户需要查明是谁雇佣这些雇佣兵在古巴执行行动，并找到相关证据。",
+    "UI_CUBA_BRIEFING": "“美洲虎”是一支在拉丁美洲活动的雇佣兵组织。最近，他们将行动范围扩展到了古巴，客户对此非常不满。你需要查明是谁雇佣了“美洲虎”，并通过除掉他们的首领胡安·科尔塔萨尔，向他们表明古巴不欢迎他们。\n\n你知道该怎么做，47。"
+  },
+  "chineseTraditional": {
+    "UI_LOCATION_PARENT_CUBA_COUNTRY": "古巴",
+    "UI_LOCATION_PARENT_CUBA_CITY": "歌唱山脈",
+    "UI_LOCATION_CUBA_COUNTRY": "古巴",
+    "UI_LOCATION_CUBA_CITY": "歌唱山脈",
+    "UI_LOCATION_CUBA_TITLE": "歡迎來到古巴",
+    "UI_CUBA_OBJECTIVE_SAFE": "客戶需要查明是誰僱用這些傭兵在古巴執行行動，並取得相關證據。",
+    "UI_CUBA_BRIEFING": "「美洲虎」是一支在拉丁美洲活動的傭兵組織。最近，他們將行動範圍擴展到了古巴，客戶對此非常不滿。你需要查明是誰僱用了「美洲虎」，並透過除掉他們的首領胡安·科爾塔薩爾，向他們表明古巴不歡迎他們。\n\n你知道該怎麼做，47。"
+  },
+  "japanese": {
+    "UI_LOCATION_PARENT_CUBA_COUNTRY": "キューバ",
+    "UI_LOCATION_PARENT_CUBA_CITY": "歌う山脈",
+    "UI_LOCATION_CUBA_COUNTRY": "キューバ",
+    "UI_LOCATION_CUBA_CITY": "歌う山脈",
+    "UI_LOCATION_CUBA_TITLE": "キューバへようこそ",
+    "UI_CUBA_OBJECTIVE_SAFE": "依頼人は、キューバで作戦を展開するために傭兵たちを雇った人物を突き止め、その証拠を手に入れる必要がある。",
+    "UI_CUBA_BRIEFING": "ジャガーズはラテンアメリカで活動する傭兵集団だ。最近、キューバにも活動範囲を広げており、依頼人はこの動きを快く思っていない。ジャガーズを雇った人物を突き止め、リーダーのフアン・コルタサルを排除することで、この国に彼らの居場所はないと知らしめる必要がある。\n\nやるべきことはわかっているな、47。"
+  }
 	},
 	"packagedefinition": [
 		{
