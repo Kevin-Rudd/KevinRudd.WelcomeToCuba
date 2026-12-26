@@ -1,0 +1,16 @@
+{
+	"id": "[assembly:/localization/hitman6/conversations/ui/pro/menutext.sweetmenutext].pc_localized-textlist",
+	"lines": {
+		"UI_LOCATION_ICA_FACILITY_NAME": {
+			"chineseSimplified": "古巴塞拉坎坦特",
+			"chineseTraditional": "古巴塞拉坎坦特",
+			"english": "Sierra Cantante, Cuba",
+			"french": "Sierra Cantante, Cuba",
+			"german": "Sierra Cantante, Kuba",
+			"italian": "Sierra Cantante, Cuba",
+			"japanese": "シエラ カンタンテ、キューバ",
+			"russian": "Сьерра-Кантанте, Куба",
+			"spanish": "Sierra Cantante, Cuba"
+		}
+	}
+}

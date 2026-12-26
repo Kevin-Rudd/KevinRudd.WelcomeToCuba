@@ -1,363 +1,95 @@
 {
-	"version": "0.9.1",
 	"id": "KevinRudd.WelcomeToCuba",
 	"name": "Welcome To Cuba",
-	"blobsFolders": ["blobs"],
-	"contentFolders": ["content"],
-	"updateCheck": "https://raw.githubusercontent.com/Kevin-Rudd/KevinRudd.WelcomeToCuba/master/updates.json",
 	"description": "Sets 'The Final Test' at a 'real' airfield in Cuba rather than a silo in Greenland. Works online.",
 	"authors": ["Kevin Rudd"],
-	"peacockPlugins": ["WelcomeToCuba.plugin.js"],
-	"dependencies": [
-		"00870F35C4100A12,009F13E2E3F941F2,001C19288621834A",
-		"0049E402097FE46D,000BA41D084B1850",{
-			"runtimeID": "0016857FFC1B3C75,00C9828BAE046227,00C312F3F201A74E",
-			"comment": "Dugong Music",
-			"toChunk": 1
-		},{
-			"runtimeID": "00C7E997840E11D9",
-			"comment": "Skunk Sky",
-			"portFromChunk1": true
-		},"005731A0439FDF16,008B845B79C7713E,00D65881050E89B4","004DD64E7E835FE5","0075E0E64FC8B786","0094346108D3BCE8","00EDAC6AB40BE5A6","002C7C6085542586",
-		"0065DA77A1B050D1","000A90EDC108755A","0018B5C337EFA649","00E675905F89B5AD",
-		"00E569DC2B6F19FC", "0017C8E59931B20A", "008214A87DB0C179","00B2F001F8A53617",
-		"001EAAAD78B8E60F","0011FB3B3151F8B6","0083308AE7CBFD90","00F2352B1AC67B47",
-		"000E29678C0117A1","00B02F9BD6357B46","00E67884F5C3E391","00C32BA588A2EF4E",
-		"0029FCEC8F733B1F","006011AB83514A04","002D55ADB4FF1E70","00FB8C9E12E38D5C","0080629981257C5E","00B6D07E7B3D6043",
-		"0054E48D9845DA22","00B908AB403626C2","00719C5A3511A5B6","00A724DB06D5163F","005AC9F8B99CF507",
-		"001C0A3B26E38A14","0013D8676507FD49","000EDF8447896471","0000BE483C5B58A9","0043EA47A8A6B7DA",{
-			"runtimeID": "00D03F330BE61DCF",
-			"comment": "Radio Tower",
-			"portFromChunk1": true
-		},{
-			"runtimeID": "007F8E94792894A6",
-			"comment": "Mendoza Head of Security",
-			"toChunk": 1
-		},{
-			"runtimeID": "0074BC921646CEE2",
-			"comment": "Mendoza Mercenaries",
-			"toChunk": 1
-		},"00746FB20D1C98C1",{
-			"runtimeID": "00A2AF5A03872B04",
-			"comment": "THUGES SDEFs",
-			"portFromChunk1": true
-		},{
-			"runtimeID": "00D4AD6F73436813",
-			"comment": "THUGES SDEFs",
-			"portFromChunk1": true
-		},{
-			"runtimeID": "004FA8130E038A1A",
-			"comment": "THUGES SDEFs",
-			"portFromChunk1": true
-		},{
-		"runtimeID": "003C7A98980FF033",
-		"comment": "Colombia Ground Piece",
-		"portFromChunk1": true
-	},{
-		"runtimeID": "00753F60E3B43D71",
-		"comment": "Colombia Rock",
-		"portFromChunk1": true
-	},{
-		"runtimeID": "00AAF9822C3D6E65",
-		"comment": "prison_int_doorframe_4x4_a",
-		"portFromChunk1": true
-	},{
-		"runtimeID": "0072FE537EEDC5D5",
-		"comment": "prison_int_wall_4x4_a",
-		"portFromChunk1": true
-	},{
-		"runtimeID": "00B026278CDB88C2",
-		"comment": "prison_int_wall_2x4_a",
-		"portFromChunk1": true
-	},{
-		"runtimeID": "00FB43EBAA65ADCB",
-		"comment": "a_int_wall_3x4_blank_a",
-		"portFromChunk1": true
-	},{
-		"runtimeID": "00C36C7B4E06B56D",
-		"comment": "villa_inside_wall_4x5m_a",
-		"portFromChunk1": true
-	},{
-		"runtimeID": "00AE4095BD7B4BB8",
-		"comment": "Soviet Helicopter",
-		"portFromChunk1": true
-	},{
-		"runtimeID": "00630331F49279F5",
-		"comment": "Dugong Sound",
-		"portFromChunk1": true
-	},{
-		"runtimeID": "00032972CFAF8528",
-		"comment": "Dugong Soundbank",
-		"portFromChunk1": true
-	},{
-		"runtimeID": "009C39B3346B3B49",
-		"comment": "Seagull Ground",
-		"portFromChunk1": true
-	},{
-		"runtimeID": "00E84516663E9657",
-		"comment": "Colombia Trees",
-		"portFromChunk1": true
-	},{
-		"runtimeID": "0023F4A8D8717388",
-		"comment": "Colombia Trees",
-		"portFromChunk1": true
-	},{
-		"runtimeID": "0008624B83DED7D8",
-		"comment": "Colombia Trees",
-		"portFromChunk1": true
-	},{
-		"runtimeID": "003EBC8B1A766A14",
-		"comment": "Colombia Trees",
-		"portFromChunk1": true
-	},{
-		"runtimeID": "0066646AE9C60502",
-		"comment": "Colombia Trees",
-		"portFromChunk1": true
-	},{
-		"runtimeID": "0079290FD6E771A4",
-		"comment": "Colombia Trees",
-		"portFromChunk1": true
-	},{
-		"runtimeID": "0039B4652887765A",
-		"comment": "Colombia Trees",
-		"portFromChunk1": true
-	},{
-		"runtimeID": "00733CE031C9B295",
-		"comment": "Colombia Trees",
-		"portFromChunk1": true
-	},{
-		"runtimeID": "00734B15D9F0AC56",
-		"comment": "Colombia Trees",
-		"portFromChunk1": true
-	},{
-		"runtimeID": "00163D2EAF77F128",
-		"comment": "Colombia Trees",
-		"portFromChunk1": true
-	},{
-		"runtimeID": "0084CF8B5BF10A5C",
-		"comment": "Colombia Vistas",
-		"portFromChunk1": true
-	},{
-		"runtimeID": "0086D3FF5A23FF8A",
-		"comment": "Colombia Vistas",
-		"portFromChunk1": true
-	},{
-		"runtimeID": "0067A506309E7D77",
-		"comment": "Colombia Vistas",
-		"portFromChunk1": true
-	},{
-		"runtimeID": "00F82189E98CD993",
-		"comment": "Colombia Vistas",
-		"portFromChunk1": true
-	},{
-		"runtimeID": "0056A6A178FACFD8",
-		"comment": "Colombia Vistas",
-		"portFromChunk1": true
-	},{
-		"runtimeID": "00221C101D068B09",
-		"comment": "Colombia Vistas",
-		"portFromChunk1": true
-	},{
-		"runtimeID": "0078FF6B669DFF1B",
-		"comment": "Colombia Vistas",
-		"portFromChunk1": true
-	},{
-		"runtimeID": "007F678C6A46FDA0",
-		"comment": "Colombia Vistas",
-		"portFromChunk1": true
-	},{
-		"runtimeID": "00F878A932945D3C",
-		"comment": "Colombia Vistas",
-		"portFromChunk1": true
-	},{
-		"runtimeID": "009B154F0B68AD75",
-		"comment": "Colombia Vistas",
-		"portFromChunk1": true
-	},{
-		"runtimeID": "00209FAC41BD6DAA",
-		"comment": "Colombia Vistas",
-		"portFromChunk1": true
-	},{
-		"runtimeID": "00CCAFE9AEF51E7E",
-		"comment": "Colombia Vistas",
-		"portFromChunk1": true
-	},{
-		"runtimeID": "00203DB8E381114D",
-		"comment": "Colombia Vistas",
-		"portFromChunk1": true
-	},{
-		"runtimeID": "00A576E96BDF9513",
-		"comment": "Colombia Vistas",
-		"portFromChunk1": true
-	},{
-		"runtimeID": "004AF57E9565D7E6",
-		"comment": "Colombia Vistas",
-		"portFromChunk1": true
-	},{
-		"runtimeID": "0076553EF3989023",
-		"comment": "Colorado Ground Stuff",
-		"portFromChunk1": true
-	},{
-		"runtimeID": "00F4CEFCBC28FEB9",
-		"comment": "Colorado Ground Stuff",
-		"portFromChunk1": true
-	},{
-		"runtimeID": "0002AEAE2EF54B46",
-		"comment": "Colorado Ground Stuff",
-		"portFromChunk1": true
-	},{
-		"runtimeID": "003D6A1767EA2DEB",
-		"comment": "[assembly:/_pro/environment/materials/generic/ground/colombia_blend_sandstone_mud_dirt_g.mi].pc_mi",
-		"portFromChunk1": true
-	},{
-		"runtimeID": "00DBD0E72CCCB165",
-		"comment": "Sky_Falcon",
-		"portFromChunk1": true
-	},{
-		"runtimeID": "004F5FFA5651FB35",
-		"comment": "starfield",
-		"portFromChunk1": true
-	},{
-		"runtimeID": "0026E1082076FBA6",
-		"comment": "starfield",
-		"portFromChunk1": true
-	}],
+	"version": "0.9.1",
+	"frameworkVersion": "3.0.2",
+	"url": "https://nexusmods.com/hitman3/mods/863",
+	"conditions": { "supportedGames": ["h3"] },
+	"data": {
+		"contentFolders": ["content"],
+		"blobFolders": ["blobs"],
+		"localisation": {
+			"UI_LOCATION_PARENT_CUBA_COUNTRY": {
+				"english": "Cuba",
+				"german": "Kuba",
+				"russian": "Куба",
+				"chineseSimplified": "古巴",
+				"chineseTraditional": "古巴",
+				"japanese": "キューバ"
+			},
+			"UI_LOCATION_PARENT_CUBA_CITY": {
+				"english": "Sierra Cantante",
+				"russian": "Сьерра-Кантанте",
+				"chineseSimplified": "歌唱山脉",
+				"chineseTraditional": "歌唱山脈",
+				"japanese": "歌う山脈"
+			},
+			"UI_LOCATION_CUBA_COUNTRY": {
+				"english": "Cuba",
+				"german": "Kuba",
+				"russian": "Куба",
+				"chineseSimplified": "古巴",
+				"chineseTraditional": "古巴",
+				"japanese": "キューバ"
+			},
+			"UI_LOCATION_CUBA_CITY": {
+				"english": "Sierra Cantante",
+				"russian": "Сьерра-Кантанте",
+				"chineseSimplified": "歌唱山脉",
+				"chineseTraditional": "歌唱山脈",
+				"japanese": "歌う山脈"
+			},
+			"UI_LOCATION_CUBA_TITLE": {
+				"english": "Welcome To Cuba",
+				"french": "Bienvenue à Cuba",
+				"italian": "Benvenuti a Cuba",
+				"german": "Willkommen in Kuba",
+				"spanish": "Bienvenidos a Cuba",
+				"russian": "Добро пожаловать на Кубу",
+				"chineseSimplified": "欢迎来到古巴",
+				"chineseTraditional": "歡迎來到古巴",
+				"japanese": "キューバへようこそ"
+			},
+			"UI_CUBA_OBJECTIVE_SAFE": {
+				"english": "The client needs to find out who hired the mercenaries to run operations in Cuba, and they need evidence",
+				"french": "Le client doit découvrir qui a engagé les mercenaires pour mener des opérations à Cuba, et il lui faut des preuves.",
+				"italian": "Il cliente deve scoprire chi ha ingaggiato i mercenari per condurre operazioni a Cuba e ha bisogno di prove.",
+				"german": "Der Auftraggeber muss herausfinden, wer die Söldner für ihre Einsätze in Kuba angeheuert hat, und benötigt dafür Beweise.",
+				"spanish": "El cliente necesita averiguar quién contrató a los mercenarios para llevar a cabo operaciones en Cuba y necesita pruebas.",
+				"russian": "Клиенту необходимо выяснить, кто нанял наёмников для проведения операций на Кубе, и собрать доказательства.",
+				"chineseSimplified": "客户需要查明是谁雇佣这些雇佣兵在古巴执行行动，并找到相关证据。",
+				"chineseTraditional": "客戶需要查明是誰僱用這些傭兵在古巴執行行動，並取得相關證據。",
+				"japanese": "依頼人は、キューバで作戦を展開するために傭兵たちを雇った人物を突き止め、その証拠を手に入れる必要がある。"
+			},
+			"UI_CUBA_BRIEFING": {
+				"english": "The Jaguars are a mercenary group operating in Latina America. They've recently expanded operations into Cuba and the client is not happy with this development. They need to find out who's hired the Jaguars and send a message they're not welcome in the country by eliminating the mercenary leader, Juan Cortazar.\n\nYou know what to do, 47.",
+				"french": "Les Jaguars sont un groupe de mercenaires opérant en Amérique latine. Ils ont récemment étendu leurs opérations à Cuba, une évolution qui déplaît fortement au client. Il faut découvrir qui a engagé les Jaguars et leur faire comprendre qu'ils ne sont pas les bienvenus dans le pays en éliminant leur chef, Juan Cortazar.\n\nVous savez ce qu'il vous reste à faire, 47.",
+				"italian": "I Jaguars sono un gruppo di mercenari che opera in America Latina. Di recente hanno esteso le loro attività a Cuba, e il cliente non ha affatto gradito questa novità. Bisogna scoprire chi ha ingaggiato i Jaguars e mandare un messaggio chiaro: non sono i benvenuti nel Paese. Per farlo, bisogna eliminare il loro capo, Juan Cortazar.\n\nSai cosa fare, 47.",
+				"german": "Die Jaguars sind eine Söldnergruppe, die in Lateinamerika operiert. Kürzlich haben sie ihre Aktivitäten auf Kuba ausgeweitet, was dem Auftraggeber überhaupt nicht gefällt. Es muss herausgefunden werden, wer die Jaguars angeheuert hat. Gleichzeitig soll ihnen durch die Ausschaltung ihres Anführers Juan Cortazar unmissverständlich klargemacht werden, dass sie im Land nicht willkommen sind.\n\nDu weißt, was zu tun ist, 47.",
+				"spanish": "Los Jaguars son un grupo de mercenarios que opera en América Latina. Recientemente han ampliado sus operaciones a Cuba, algo que no le ha sentado nada bien al cliente. Necesitan averiguar quién ha contratado a los Jaguars y dejarles claro que no son bienvenidos en el país eliminando a su líder, Juan Cortazar.\n\nYa sabes lo que tienes que hacer, 47.",
+				"russian": "«Ягуары» — группа наёмников, действующая в Латинской Америке. Недавно они расширили свою деятельность на Кубу, и клиент крайне недоволен этим развитием событий. Необходимо выяснить, кто нанял «Ягуаров», и дать им понять, что им не рады в стране, устранив их лидера, Хуана Кортасара.\n\nВы знаете, что делать, 47.",
+				"chineseSimplified": "“美洲虎”是一支在拉丁美洲活动的雇佣兵组织。最近，他们将行动范围扩展到了古巴，客户对此非常不满。你需要查明是谁雇佣了“美洲虎”，并通过除掉他们的首领胡安·科尔塔萨尔，向他们表明古巴不欢迎他们。\n\n你知道该怎么做，47。",
+				"chineseTraditional": "「美洲虎」是一支在拉丁美洲活動的傭兵組織。最近，他們將行動範圍擴展到了古巴，客戶對此非常不滿。你需要查明是誰僱用了「美洲虎」，並透過除掉他們的首領胡安·科爾塔薩爾，向他們表明古巴不歡迎他們。\n\n你知道該怎麼做，47。",
+				"japanese": "ジャガーズはラテンアメリカで活動する傭兵集団だ。最近、キューバにも活動範囲を広げており、依頼人はこの動きを快く思っていない。ジャガーズを雇った人物を突き止め、リーダーのフアン・コルタサルを排除することで、この国に彼らの居場所はないと知らしめる必要がある。\n\nやるべきことはわかっているな、47。"
+			}
+		},
+		"peacockPlugins": ["WelcomeToCuba.plugin.js"]
+	},
 	"options": [
 		{
-			"name": "No AOM",
+			"id": "aom-content",
 			"type": "conditional",
-			"condition": "\"KevinRudd.AccentOverhaul\" not in config.loadOrder",
-			"contentFolders": [
-				"AOM Shit"
-			],
-			"dependencies": [
-				{
-					"runtimeID": "0094930EFDEEA0FE",
-					"comment": "Janus",
-					"portFromChunk1": true
-				},
-				{
-					"runtimeID": "00BDAFDA7A6DDAF4",
-					"comment": "Strandberg",
-					"portFromChunk1": true
-				},
-				"00C971B032756DED",
-				"00F29C6A6DA00025"
-			]
+			"condition": "!mod_enabled(`KevinRudd.AccentOverhaul@1.9.2`) && !mod_enabled(`KevinRudd.FreelancerVariations@2.0.0`)",
+			"data": {
+				"contentFolders": [
+					"AOM Shit"
+				],
+				"restoreResources": [
+					"[assembly:/localization/hitman6/conversations/ai/janus/clscmbt_tnt_janus.sweetdialog].pc_dialogevent"
+				]
+			}
 		}
-	],
-	"localisationOverrides": {
-				"008D33DE8C75CACB": {
-					"english": {
-						"1626680168": "Sierra Cantante, Cuba"
-					},
-					"french": {"1626680168": "Sierra Cantante, Cuba"},
-					"italian": {"1626680168": "Sierra Cantante, Cuba"},
-					"german": {"1626680168": "Sierra Cantante, Kuba"},
-					"spanish": {"1626680168": "Sierra Cantante, Cuba"},
-					"russian": {"1626680168": "Сьерра-Кантанте, Куба"},
-					"chineseSimplified": {"1626680168": "古巴塞拉坎坦特"},
-					"chineseTraditional": {"1626680168": "古巴塞拉坎坦特"},
-					"japanese": {"1626680168": "シエラ カンタンテ、キューバ"}
-				}
-			},
-	"localisation": {
-  "english": {
-    "UI_LOCATION_PARENT_CUBA_COUNTRY": "Cuba",
-    "UI_LOCATION_PARENT_CUBA_CITY": "Sierra Cantante",
-    "UI_LOCATION_CUBA_COUNTRY": "Cuba",
-    "UI_LOCATION_CUBA_CITY": "Sierra Cantante",
-    "UI_LOCATION_CUBA_TITLE": "Welcome To Cuba",
-    "UI_CUBA_OBJECTIVE_SAFE": "The client needs to find out who hired the mercenaries to run operations in Cuba, and they need evidence",
-    "UI_CUBA_BRIEFING": "The Jaguars are a mercenary group operating in Latina America. They've recently expanded operations into Cuba and the client is not happy with this development. They need to find out who's hired the Jaguars and send a message they're not welcome in the country by eliminating the mercenary leader, Juan Cortazar.\n\nYou know what to do, 47."
-  },
-  "french": {
-    "UI_LOCATION_PARENT_CUBA_COUNTRY": "Cuba",
-    "UI_LOCATION_PARENT_CUBA_CITY": "Sierra Cantante",
-    "UI_LOCATION_CUBA_COUNTRY": "Cuba",
-    "UI_LOCATION_CUBA_CITY": "Sierra Cantante",
-    "UI_LOCATION_CUBA_TITLE": "Bienvenue à Cuba",
-    "UI_CUBA_OBJECTIVE_SAFE": "Le client doit découvrir qui a engagé les mercenaires pour mener des opérations à Cuba, et il lui faut des preuves.",
-    "UI_CUBA_BRIEFING": "Les Jaguars sont un groupe de mercenaires opérant en Amérique latine. Ils ont récemment étendu leurs opérations à Cuba, une évolution qui déplaît fortement au client. Il faut découvrir qui a engagé les Jaguars et leur faire comprendre qu'ils ne sont pas les bienvenus dans le pays en éliminant leur chef, Juan Cortazar.\n\nVous savez ce qu'il vous reste à faire, 47."
-  },
-  "italian": {
-    "UI_LOCATION_PARENT_CUBA_COUNTRY": "Cuba",
-    "UI_LOCATION_PARENT_CUBA_CITY": "Sierra Cantante",
-    "UI_LOCATION_CUBA_COUNTRY": "Cuba",
-    "UI_LOCATION_CUBA_CITY": "Sierra Cantante",
-    "UI_LOCATION_CUBA_TITLE": "Benvenuti a Cuba",
-    "UI_CUBA_OBJECTIVE_SAFE": "Il cliente deve scoprire chi ha ingaggiato i mercenari per condurre operazioni a Cuba e ha bisogno di prove.",
-    "UI_CUBA_BRIEFING": "I Jaguars sono un gruppo di mercenari che opera in America Latina. Di recente hanno esteso le loro attività a Cuba, e il cliente non ha affatto gradito questa novità. Bisogna scoprire chi ha ingaggiato i Jaguars e mandare un messaggio chiaro: non sono i benvenuti nel Paese. Per farlo, bisogna eliminare il loro capo, Juan Cortazar.\n\nSai cosa fare, 47."
-  },
-  "german": {
-    "UI_LOCATION_PARENT_CUBA_COUNTRY": "Kuba",
-    "UI_LOCATION_PARENT_CUBA_CITY": "Sierra Cantante",
-    "UI_LOCATION_CUBA_COUNTRY": "Kuba",
-    "UI_LOCATION_CUBA_CITY": "Sierra Cantante",
-    "UI_LOCATION_CUBA_TITLE": "Willkommen in Kuba",
-    "UI_CUBA_OBJECTIVE_SAFE": "Der Auftraggeber muss herausfinden, wer die Söldner für ihre Einsätze in Kuba angeheuert hat, und benötigt dafür Beweise.",
-    "UI_CUBA_BRIEFING": "Die Jaguars sind eine Söldnergruppe, die in Lateinamerika operiert. Kürzlich haben sie ihre Aktivitäten auf Kuba ausgeweitet, was dem Auftraggeber überhaupt nicht gefällt. Es muss herausgefunden werden, wer die Jaguars angeheuert hat. Gleichzeitig soll ihnen durch die Ausschaltung ihres Anführers Juan Cortazar unmissverständlich klargemacht werden, dass sie im Land nicht willkommen sind.\n\nDu weißt, was zu tun ist, 47."
-  },
-  "spanish": {
-    "UI_LOCATION_PARENT_CUBA_COUNTRY": "Cuba",
-    "UI_LOCATION_PARENT_CUBA_CITY": "Sierra Cantante",
-    "UI_LOCATION_CUBA_COUNTRY": "Cuba",
-    "UI_LOCATION_CUBA_CITY": "Sierra Cantante",
-    "UI_LOCATION_CUBA_TITLE": "Bienvenidos a Cuba",
-    "UI_CUBA_OBJECTIVE_SAFE": "El cliente necesita averiguar quién contrató a los mercenarios para llevar a cabo operaciones en Cuba y necesita pruebas.",
-    "UI_CUBA_BRIEFING": "Los Jaguars son un grupo de mercenarios que opera en América Latina. Recientemente han ampliado sus operaciones a Cuba, algo que no le ha sentado nada bien al cliente. Necesitan averiguar quién ha contratado a los Jaguars y dejarles claro que no son bienvenidos en el país eliminando a su líder, Juan Cortazar.\n\nYa sabes lo que tienes que hacer, 47."
-  },
-  "russian": {
-    "UI_LOCATION_PARENT_CUBA_COUNTRY": "Куба",
-    "UI_LOCATION_PARENT_CUBA_CITY": "Сьерра-Кантанте",
-    "UI_LOCATION_CUBA_COUNTRY": "Куба",
-    "UI_LOCATION_CUBA_CITY": "Сьерра-Кантанте",
-    "UI_LOCATION_CUBA_TITLE": "Добро пожаловать на Кубу",
-    "UI_CUBA_OBJECTIVE_SAFE": "Клиенту необходимо выяснить, кто нанял наёмников для проведения операций на Кубе, и собрать доказательства.",
-    "UI_CUBA_BRIEFING": "«Ягуары» — группа наёмников, действующая в Латинской Америке. Недавно они расширили свою деятельность на Кубу, и клиент крайне недоволен этим развитием событий. Необходимо выяснить, кто нанял «Ягуаров», и дать им понять, что им не рады в стране, устранив их лидера, Хуана Кортасара.\n\nВы знаете, что делать, 47."
-  },
-  "chineseSimplified": {
-    "UI_LOCATION_PARENT_CUBA_COUNTRY": "古巴",
-    "UI_LOCATION_PARENT_CUBA_CITY": "歌唱山脉",
-    "UI_LOCATION_CUBA_COUNTRY": "古巴",
-    "UI_LOCATION_CUBA_CITY": "歌唱山脉",
-    "UI_LOCATION_CUBA_TITLE": "欢迎来到古巴",
-    "UI_CUBA_OBJECTIVE_SAFE": "客户需要查明是谁雇佣这些雇佣兵在古巴执行行动，并找到相关证据。",
-    "UI_CUBA_BRIEFING": "“美洲虎”是一支在拉丁美洲活动的雇佣兵组织。最近，他们将行动范围扩展到了古巴，客户对此非常不满。你需要查明是谁雇佣了“美洲虎”，并通过除掉他们的首领胡安·科尔塔萨尔，向他们表明古巴不欢迎他们。\n\n你知道该怎么做，47。"
-  },
-  "chineseTraditional": {
-    "UI_LOCATION_PARENT_CUBA_COUNTRY": "古巴",
-    "UI_LOCATION_PARENT_CUBA_CITY": "歌唱山脈",
-    "UI_LOCATION_CUBA_COUNTRY": "古巴",
-    "UI_LOCATION_CUBA_CITY": "歌唱山脈",
-    "UI_LOCATION_CUBA_TITLE": "歡迎來到古巴",
-    "UI_CUBA_OBJECTIVE_SAFE": "客戶需要查明是誰僱用這些傭兵在古巴執行行動，並取得相關證據。",
-    "UI_CUBA_BRIEFING": "「美洲虎」是一支在拉丁美洲活動的傭兵組織。最近，他們將行動範圍擴展到了古巴，客戶對此非常不滿。你需要查明是誰僱用了「美洲虎」，並透過除掉他們的首領胡安·科爾塔薩爾，向他們表明古巴不歡迎他們。\n\n你知道該怎麼做，47。"
-  },
-  "japanese": {
-    "UI_LOCATION_PARENT_CUBA_COUNTRY": "キューバ",
-    "UI_LOCATION_PARENT_CUBA_CITY": "歌う山脈",
-    "UI_LOCATION_CUBA_COUNTRY": "キューバ",
-    "UI_LOCATION_CUBA_CITY": "歌う山脈",
-    "UI_LOCATION_CUBA_TITLE": "キューバへようこそ",
-    "UI_CUBA_OBJECTIVE_SAFE": "依頼人は、キューバで作戦を展開するために傭兵たちを雇った人物を突き止め、その証拠を手に入れる必要がある。",
-    "UI_CUBA_BRIEFING": "ジャガーズはラテンアメリカで活動する傭兵集団だ。最近、キューバにも活動範囲を広げており、依頼人はこの動きを快く思っていない。ジャガーズを雇った人物を突き止め、リーダーのフアン・コルタサルを排除することで、この国に彼らの居場所はないと知らしめる必要がある。\n\nやるべきことはわかっているな、47。"
-  }
-	},
-	"packagedefinition": [
-		{
-			"type": "entity",
-			"partition": "base",
-			"path": "[assembly:/_pro/scenes/missions/thefacility/modernisation_cuba.brick].entitytype"
-		},{
-			"type": "entity",
-			"partition": "base",
-			"path": "[assembly:/_pro/scenes/missions/thefacility/ambrose_music.brick].entitytype"
-		},{
-			"type": "entity",
-			"partition": "base",
-			"path": "[assembly:/_pro/scenes/missions/thefacility/tod_cuba_midday.brick].entitytype"
-		}
-	],
-	"frameworkVersion": "2.2.0"
+	]
 }

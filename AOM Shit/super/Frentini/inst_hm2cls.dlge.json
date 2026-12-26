@@ -1,0 +1,47 @@
+{
+	"$schema": "https://tonytools.win/schemas/sweet/dialogevent.schema.json",
+	"id": "[assembly:/localization/hitman6/conversations/ai/et_frentini/inst_hm2cls_et_frentini.sweetdialog].pc_dialogevent",
+	"ditl": "[assembly:/localization/hitman6.sweet].pc_dialogsoundtemplatelist",
+	"clng": "[assembly:/localization/hitman6.sweet].pc_cascadinglanguagedependencies",
+	"root": {
+		"type": "Random",
+		"containers": [
+			{
+				"type": "WavFile",
+				"name": "dr3781_loopwlkntlk01_et_frentini_001",
+				"weight": 0.3333333333,
+				"soundtag": "In-world_Mission_Important",
+				"languages": {
+					"en": {
+						"wav": "[assembly:/sound/wwise/originals/voices/english(us)/paris/3000_elusive/3700_frenchmartini/3700_story/dr3781_loopwlkntlk01_et_frentini_001.wav].pc_wes",
+						"anim": "[assembly:/_pro/facefx/exported_animation/english(us)/paris/3000_elusive/3700_frenchmartini/3700_story/dr3781_loopwlkntlk01_et_frentini_001.animset].pc_animset"
+					}
+				}
+			},
+			{
+				"type": "WavFile",
+				"name": "dr3781_loopwlkntlk01_et_frentini_002",
+				"weight": 0.3333333333,
+				"soundtag": "In-world_Mission_Important",
+				"languages": {
+					"en": {
+						"wav": "[assembly:/sound/wwise/originals/voices/english(us)/paris/3000_elusive/3700_frenchmartini/3700_story/dr3781_loopwlkntlk01_et_frentini_002.wav].pc_wes",
+						"anim": "[assembly:/_pro/facefx/exported_animation/english(us)/paris/3000_elusive/3700_frenchmartini/3700_story/dr3781_loopwlkntlk01_et_frentini_002.animset].pc_animset"
+					}
+				}
+			},
+			{
+				"type": "WavFile",
+				"name": "dr3781_loopwlkntlk01_et_frentini_004",
+				"weight": 0.3333333333,
+				"soundtag": "In-world_Mission_Important",
+				"languages": {
+					"en": {
+						"wav": "[assembly:/sound/wwise/originals/voices/english(us)/paris/3000_elusive/3700_frenchmartini/3700_story/dr3781_loopwlkntlk01_et_frentini_004.wav].pc_wes",
+						"anim": "[assembly:/_pro/facefx/exported_animation/english(us)/paris/3000_elusive/3700_frenchmartini/3700_story/dr3781_loopwlkntlk01_et_frentini_004.animset].pc_animset"
+					}
+				}
+			}
+		]
+	}
+}
