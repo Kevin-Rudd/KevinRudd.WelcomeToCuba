@@ -102,15 +102,15 @@
         "Location": "LOCATION_CUBA",
         "ScenePath": "assembly:/_pro/scenes/missions/thefacility/_scene_polarbear_005.entity",
         "Title": "UI_LOCATION_CUBA_TITLE",
-        "Subtype": "flashback",
-        "Type": "specialassignment",
+        "Subtype": "specialassignment",
+        "Type": "flashback",
         "Release": "1.0.x"
     },
     "SMF": {
         "destinations": {
             "addToDestinations": true,
             "peacockIntegration": true,
-            "narrativeContext": "Mission"
+            "narrativeContext": "flashback"
         }
     },
     "UserData": {}
