@@ -90,7 +90,7 @@
     },
     "SMF": {
         "destinations": {
-            "addToDestinations": true,
+            "addToDestinations": false,
             "peacockIntegration": true,
             "narrativeContext": "modern_cuba_tile"
         }

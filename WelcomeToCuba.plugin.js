@@ -2091,7 +2091,7 @@ const cubaChallenges = [
         }
     ]
 
-	controller.missionsInLocations["LOCATION_CUBA"] = ["aba5f2b1-8529-48bb-a596-717f75f5eacb", "ada5f2b1-8529-48bb-a596-717f75f5eacb","c469d91d-01fc-4314-b22c-71cb804e92c0"]
+	controller.missionsInLocation["h3"]["LOCATION_CUBA"] = ["aba5f2b1-8529-48bb-a596-717f75f5eacb", "ada5f2b1-8529-48bb-a596-717f75f5eacb","c469d91d-01fc-4314-b22c-71cb804e92c0"]
 
 	controller.configManager.configs.LocationsData["parents"]["LOCATION_PARENT_CUBA"] = {
 		Id: "LOCATION_PARENT_CUBA",
