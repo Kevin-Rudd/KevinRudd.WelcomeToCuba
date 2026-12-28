@@ -3,7 +3,7 @@
 	"name": "Welcome To Cuba",
 	"description": "Sets 'The Final Test' at a 'real' airfield in Cuba rather than a silo in Greenland. Works online.",
 	"authors": ["Kevin Rudd"],
-	"version": "0.9.1",
+	"version": "9.2.0",
 	"frameworkVersion": "3.0.2",
 	"url": "https://nexusmods.com/hitman3/mods/863",
 	"conditions": { "supportedGames": ["h3"] },
